@@ -1,0 +1,501 @@
+ticker,company,exchange,country,sector,currency
+AAPL,Apple,NASDAQ,United States,Technology,USD
+MSFT,Microsoft,NASDAQ,United States,Financials,USD
+NVDA,NVIDIA,NASDAQ,United States,Healthcare,USD
+AMZN,Amazon,NASDAQ,United States,Consumer Discretionary,USD
+GOOGL,Alphabet,NASDAQ,United States,Consumer Staples,USD
+GOOG,GOOG,NASDAQ,United States,Industrials,USD
+META,Meta Platforms,NASDAQ,United States,Energy,USD
+BRK-B,BRK-B,NYSE,United States,Materials,USD
+JPM,JPM,NYSE,United States,Utilities,USD
+V,V,NYSE,United States,Communication Services,USD
+UNH,UNH,NYSE,United States,Technology,USD
+HD,HD,NYSE,United States,Financials,USD
+MA,MA,NYSE,United States,Healthcare,USD
+PG,PG,NYSE,United States,Consumer Discretionary,USD
+XOM,XOM,NYSE,United States,Consumer Staples,USD
+LLY,LLY,NYSE,United States,Industrials,USD
+CVX,CVX,NYSE,United States,Energy,USD
+ABBV,ABBV,NYSE,United States,Materials,USD
+MRK,MRK,NYSE,United States,Utilities,USD
+AVGO,AVGO,NYSE,United States,Communication Services,USD
+COST,COST,NASDAQ,United States,Technology,USD
+PEP,PEP,NASDAQ,United States,Financials,USD
+KO,KO,NYSE,United States,Healthcare,USD
+WMT,WMT,NYSE,United States,Consumer Discretionary,USD
+DIS,DIS,NYSE,United States,Consumer Staples,USD
+NFLX,NFLX,NASDAQ,United States,Industrials,USD
+AMD,AMD,NASDAQ,United States,Energy,USD
+INTC,INTC,NASDAQ,United States,Materials,USD
+CRM,CRM,NYSE,United States,Utilities,USD
+ORCL,ORCL,NYSE,United States,Communication Services,USD
+ACN,ACN,NYSE,United States,Technology,USD
+IBM,IBM,NYSE,United States,Financials,USD
+CSCO,CSCO,NASDAQ,United States,Healthcare,USD
+QCOM,QCOM,NASDAQ,United States,Consumer Discretionary,USD
+TXN,TXN,NASDAQ,United States,Consumer Staples,USD
+AMGN,AMGN,NASDAQ,United States,Industrials,USD
+HON,HON,NYSE,United States,Energy,USD
+UPS,UPS,NYSE,United States,Materials,USD
+RTX,RTX,NYSE,United States,Utilities,USD
+BA,BA,NYSE,United States,Communication Services,USD
+CAT,CAT,NYSE,United States,Technology,USD
+DE,DE,NYSE,United States,Financials,USD
+GE,GE,NYSE,United States,Healthcare,USD
+MMM,MMM,NYSE,United States,Consumer Discretionary,USD
+GS,GS,NYSE,United States,Consumer Staples,USD
+MS,MS,NYSE,United States,Industrials,USD
+BAC,BAC,NYSE,United States,Energy,USD
+WFC,WFC,NYSE,United States,Materials,USD
+C,C,NYSE,United States,Utilities,USD
+SCHW,SCHW,NYSE,United States,Communication Services,USD
+BLK,BLK,NYSE,United States,Technology,USD
+SPG,SPG,NYSE,United States,Financials,USD
+ADBE,ADBE,NASDAQ,United States,Healthcare,USD
+NOW,NOW,NASDAQ,United States,Consumer Discretionary,USD
+INTU,INTU,NASDAQ,United States,Consumer Staples,USD
+ISRG,ISRG,NASDAQ,United States,Industrials,USD
+BKNG,BKNG,NASDAQ,United States,Energy,USD
+TMO,TMO,NYSE,United States,Materials,USD
+DHR,DHR,NYSE,United States,Utilities,USD
+LIN,LIN,NYSE,United States,Communication Services,USD
+NEE,NEE,NYSE,United States,Technology,USD
+DUK,DUK,NYSE,United States,Financials,USD
+SO,SO,NYSE,United States,Healthcare,USD
+AEP,AEP,NYSE,United States,Consumer Discretionary,USD
+EXC,EXC,NYSE,United States,Consumer Staples,USD
+SBUX,SBUX,NYSE,United States,Industrials,USD
+MCD,MCD,NYSE,United States,Energy,USD
+NKE,NKE,NYSE,United States,Materials,USD
+LULU,LULU,NYSE,United States,Utilities,USD
+TJX,TJX,NYSE,United States,Communication Services,USD
+LOW,LOW,NYSE,United States,Technology,USD
+TGT,TGT,NYSE,United States,Financials,USD
+DG,DG,NYSE,United States,Healthcare,USD
+DLTR,DLTR,NYSE,United States,Consumer Discretionary,USD
+EBAY,EBAY,NASDAQ,United States,Consumer Staples,USD
+ETSY,ETSY,NASDAQ,United States,Industrials,USD
+ABNB,ABNB,NASDAQ,United States,Energy,USD
+UBER,UBER,NASDAQ,United States,Materials,USD
+LYFT,LYFT,NASDAQ,United States,Utilities,USD
+DASH,DASH,NASDAQ,United States,Communication Services,USD
+SHOP,SHOP,NASDAQ,United States,Technology,USD
+SQ,SQ,NASDAQ,United States,Financials,USD
+PYPL,PYPL,NASDAQ,United States,Healthcare,USD
+COIN,COIN,NASDAQ,United States,Consumer Discretionary,USD
+PLTR,PLTR,NASDAQ,United States,Consumer Staples,USD
+SNOW,SNOW,NASDAQ,United States,Industrials,USD
+DDOG,DDOG,NASDAQ,United States,Energy,USD
+NET,NET,NASDAQ,United States,Materials,USD
+CRWD,CRWD,NASDAQ,United States,Utilities,USD
+ZS,ZS,NASDAQ,United States,Communication Services,USD
+PANW,PANW,NASDAQ,United States,Technology,USD
+FTNT,FTNT,NASDAQ,United States,Financials,USD
+ADSK,ADSK,NYSE,United States,Healthcare,USD
+ANSS,ANSS,NYSE,United States,Consumer Discretionary,USD
+CDNS,CDNS,NASDAQ,United States,Consumer Staples,USD
+SNPS,SNPS,NASDAQ,United States,Industrials,USD
+KLAC,KLAC,NASDAQ,United States,Energy,USD
+LRCX,LRCX,NASDAQ,United States,Materials,USD
+AMAT,AMAT,NASDAQ,United States,Utilities,USD
+MU,MU,NASDAQ,United States,Communication Services,USD
+ADI,ADI,NASDAQ,United States,Technology,USD
+NXPI,NXPI,NASDAQ,United States,Financials,USD
+MCHP,MCHP,NASDAQ,United States,Healthcare,USD
+ON,ON,NASDAQ,United States,Consumer Discretionary,USD
+MPWR,MPWR,NASDAQ,United States,Consumer Staples,USD
+APH,APH,NYSE,United States,Industrials,USD
+GLW,GLW,NYSE,United States,Energy,USD
+TEL,TEL,NYSE,United States,Materials,USD
+EMR,EMR,NYSE,United States,Utilities,USD
+ETN,ETN,NYSE,United States,Communication Services,USD
+PH,PH,NYSE,United States,Technology,USD
+ROK,ROK,NYSE,United States,Financials,USD
+CMI,CMI,NYSE,United States,Healthcare,USD
+PCAR,PCAR,NYSE,United States,Consumer Discretionary,USD
+FDX,FDX,NYSE,United States,Consumer Staples,USD
+DAL,DAL,NYSE,United States,Industrials,USD
+UAL,UAL,NYSE,United States,Energy,USD
+AAL,AAL,NYSE,United States,Materials,USD
+LUV,LUV,NYSE,United States,Utilities,USD
+MAR,MAR,NYSE,United States,Communication Services,USD
+HLT,HLT,NYSE,United States,Technology,USD
+WYNN,WYNN,NYSE,United States,Financials,USD
+MGM,MGM,NYSE,United States,Healthcare,USD
+DPZ,DPZ,NYSE,United States,Consumer Discretionary,USD
+YUM,YUM,NYSE,United States,Consumer Staples,USD
+CMG,CMG,NYSE,United States,Industrials,USD
+QSR,QSR,NYSE,United States,Energy,USD
+KHC,KHC,NYSE,United States,Materials,USD
+GIS,GIS,NYSE,United States,Utilities,USD
+K,K,NYSE,United States,Communication Services,USD
+HSY,HSY,NYSE,United States,Technology,USD
+CL,CL,NYSE,United States,Financials,USD
+EL,EL,NYSE,United States,Healthcare,USD
+MDLZ,MDLZ,NYSE,United States,Consumer Discretionary,USD
+MNST,MNST,NYSE,United States,Consumer Staples,USD
+STZ,STZ,NYSE,United States,Industrials,USD
+TAP,TAP,NYSE,United States,Energy,USD
+PM,PM,NYSE,United States,Materials,USD
+MO,MO,NYSE,United States,Utilities,USD
+BTI,BTI,NYSE,United States,Communication Services,USD
+CVS,CVS,NYSE,United States,Technology,USD
+CI,CI,NYSE,United States,Financials,USD
+HUM,HUM,NYSE,United States,Healthcare,USD
+ELV,ELV,NYSE,United States,Consumer Discretionary,USD
+CNC,CNC,NYSE,United States,Consumer Staples,USD
+MOH,MOH,NYSE,United States,Industrials,USD
+HCA,HCA,NYSE,United States,Energy,USD
+DVA,DVA,NYSE,United States,Materials,USD
+XRAY,XRAY,NYSE,United States,Utilities,USD
+ZBH,ZBH,NYSE,United States,Communication Services,USD
+SAP.DE,SAP,Xetra,Germany,Technology,EUR
+SIE.DE,SIE,Xetra,Germany,Financials,EUR
+ALV.DE,ALV,Xetra,Germany,Healthcare,EUR
+DTE.DE,DTE,Xetra,Germany,Consumer Discretionary,EUR
+MBG.DE,MBG,Xetra,Germany,Consumer Staples,EUR
+BMW.DE,BMW,Xetra,Germany,Industrials,EUR
+VOW3.DE,VOW3,Xetra,Germany,Energy,EUR
+ADS.DE,ADS,Xetra,Germany,Materials,EUR
+BAS.DE,BAS,Xetra,Germany,Utilities,EUR
+BAYN.DE,BAYN,Xetra,Germany,Communication Services,EUR
+DBK.DE,DBK,Xetra,Germany,Technology,EUR
+HEI.DE,HEI,Xetra,Germany,Financials,EUR
+HEN3.DE,HEN3,Xetra,Germany,Healthcare,EUR
+MUV2.DE,MUV2,Xetra,Germany,Consumer Discretionary,EUR
+RWE.DE,RWE,Xetra,Germany,Consumer Staples,EUR
+FRE.DE,FRE,Xetra,Germany,Industrials,EUR
+FME.DE,FME,Xetra,Germany,Energy,EUR
+BEI.DE,BEI,Xetra,Germany,Materials,EUR
+CON.DE,CON,Xetra,Germany,Utilities,EUR
+IFX.DE,IFX,Xetra,Germany,Communication Services,EUR
+MTX.DE,MTX,Xetra,Germany,Technology,EUR
+PUM.DE,PUM,Xetra,Germany,Financials,EUR
+SY1.DE,SY1,Xetra,Germany,Healthcare,EUR
+ZAL.DE,ZAL,Xetra,Germany,Consumer Discretionary,EUR
+HNR1.DE,HNR1,Xetra,Germany,Consumer Staples,EUR
+DHL.DE,DHL,Xetra,Germany,Industrials,EUR
+EOAN.DE,EOAN,Xetra,Germany,Energy,EUR
+ASML.AS,ASML Holding,Euronext Amsterdam,Netherlands,Materials,EUR
+HEIA.AS,HEIA,Euronext Amsterdam,Netherlands,Utilities,EUR
+INGA.AS,INGA,Euronext Amsterdam,Netherlands,Communication Services,EUR
+ADYEN.AS,ADYEN,Euronext Amsterdam,Netherlands,Technology,EUR
+PHIA.AS,PHIA,Euronext Amsterdam,Netherlands,Financials,EUR
+AKZA.AS,AKZA,Euronext Amsterdam,Netherlands,Healthcare,EUR
+KPN.AS,KPN,Euronext Amsterdam,Netherlands,Consumer Discretionary,EUR
+ABN.AS,ABN,Euronext Amsterdam,Netherlands,Consumer Staples,EUR
+RAND.AS,RAND,Euronext Amsterdam,Netherlands,Industrials,EUR
+MC.PA,LVMH,Euronext Paris,France,Energy,EUR
+OR.PA,L'Oreal,Euronext Paris,France,Materials,EUR
+AIR.PA,AIR,Euronext Paris,France,Utilities,EUR
+SU.PA,SU,Euronext Paris,France,Communication Services,EUR
+AI.PA,AI,Euronext Paris,France,Technology,EUR
+BN.PA,BN,Euronext Paris,France,Financials,EUR
+CAP.PA,CAP,Euronext Paris,France,Healthcare,EUR
+ACA.PA,ACA,Euronext Paris,France,Consumer Discretionary,EUR
+BNP.PA,BNP,Euronext Paris,France,Consumer Staples,EUR
+SAN.PA,SAN,Euronext Paris,France,Industrials,EUR
+ENGI.PA,ENGI,Euronext Paris,France,Energy,EUR
+SGO.PA,SGO,Euronext Paris,France,Materials,EUR
+DG.PA,DG,Euronext Paris,France,Utilities,EUR
+ML.PA,ML,Euronext Paris,France,Communication Services,EUR
+RI.PA,RI,Euronext Paris,France,Technology,EUR
+RMS.PA,RMS,Euronext Paris,France,Financials,EUR
+PUB.PA,PUB,Euronext Paris,France,Healthcare,EUR
+VIE.PA,VIE,Euronext Paris,France,Consumer Discretionary,EUR
+ALO.PA,ALO,Euronext Paris,France,Consumer Staples,EUR
+TTE.PA,TTE,Euronext Paris,France,Industrials,EUR
+SHEL.L,Shell,LSE,United Kingdom,Energy,GBP
+HSBA.L,HSBC,LSE,United Kingdom,Materials,GBP
+AZN.L,AstraZeneca,LSE,United Kingdom,Utilities,GBP
+ULVR.L,ULVR,LSE,United Kingdom,Communication Services,GBP
+RIO.L,RIO,LSE,United Kingdom,Technology,GBP
+BATS.L,BATS,LSE,United Kingdom,Financials,GBP
+BP.L,BP,LSE,United Kingdom,Healthcare,GBP
+GSK.L,GSK,LSE,United Kingdom,Consumer Discretionary,GBP
+LSEG.L,LSEG,LSE,United Kingdom,Consumer Staples,GBP
+DGE.L,DGE,LSE,United Kingdom,Industrials,GBP
+REL.L,REL,LSE,United Kingdom,Energy,GBP
+NG.L,NG,LSE,United Kingdom,Materials,GBP
+VOD.L,VOD,LSE,United Kingdom,Utilities,GBP
+BARC.L,BARC,LSE,United Kingdom,Communication Services,GBP
+LLOY.L,LLOY,LSE,United Kingdom,Technology,GBP
+NWG.L,NWG,LSE,United Kingdom,Financials,GBP
+STAN.L,STAN,LSE,United Kingdom,Healthcare,GBP
+PRU.L,PRU,LSE,United Kingdom,Consumer Discretionary,GBP
+AV.L,AV,LSE,United Kingdom,Consumer Staples,GBP
+MNG.L,MNG,LSE,United Kingdom,Industrials,GBP
+IAG.L,IAG,LSE,United Kingdom,Energy,GBP
+EZJ.L,EZJ,LSE,United Kingdom,Materials,GBP
+RR.L,RR,LSE,United Kingdom,Utilities,GBP
+TSCO.L,TSCO,LSE,United Kingdom,Communication Services,GBP
+SBRY.L,SBRY,LSE,United Kingdom,Technology,GBP
+ENEL.MI,ENEL,Borsa Italiana,Italy,Financials,EUR
+ENI.MI,ENI,Borsa Italiana,Italy,Healthcare,EUR
+ISP.MI,ISP,Borsa Italiana,Italy,Consumer Discretionary,EUR
+UCG.MI,UCG,Borsa Italiana,Italy,Consumer Staples,EUR
+STM.MI,STM,Borsa Italiana,Italy,Industrials,EUR
+TIT.MI,TIT,Borsa Italiana,Italy,Energy,EUR
+PIRC.MI,PIRC,Borsa Italiana,Italy,Materials,EUR
+MONC.MI,MONC,Borsa Italiana,Italy,Utilities,EUR
+RACE.MI,RACE,Borsa Italiana,Italy,Communication Services,EUR
+PRY.MI,PRY,Borsa Italiana,Italy,Technology,EUR
+NESN.SW,Nestle,SIX,Switzerland,Financials,CHF
+ROG.SW,Roche,SIX,Switzerland,Healthcare,CHF
+NOVN.SW,Novartis,SIX,Switzerland,Consumer Discretionary,CHF
+UBSG.SW,UBSG,SIX,Switzerland,Consumer Staples,CHF
+ZURN.SW,ZURN,SIX,Switzerland,Industrials,CHF
+ABBN.SW,ABBN,SIX,Switzerland,Energy,CHF
+SIKA.SW,SIKA,SIX,Switzerland,Materials,CHF
+GIVN.SW,GIVN,SIX,Switzerland,Utilities,CHF
+LONN.SW,LONN,SIX,Switzerland,Communication Services,CHF
+SAN.MC,SAN,BME,Spain,Technology,EUR
+BBVA.MC,BBVA,BME,Spain,Financials,EUR
+IBE.MC,IBE,BME,Spain,Healthcare,EUR
+ITX.MC,ITX,BME,Spain,Consumer Discretionary,EUR
+TEF.MC,TEF,BME,Spain,Consumer Staples,EUR
+REP.MC,REP,BME,Spain,Industrials,EUR
+AENA.MC,AENA,BME,Spain,Energy,EUR
+FER.MC,FER,BME,Spain,Materials,EUR
+GRF.MC,GRF,BME,Spain,Utilities,EUR
+ACS.MC,ACS,BME,Spain,Communication Services,EUR
+NOVO-B.CO,NOVO-B,Nasdaq Copenhagen,Denmark,Technology,DKK
+DANSKE.CO,DANSKE,Nasdaq Copenhagen,Denmark,Financials,DKK
+MAERSK-B.CO,MAERSK-B,Nasdaq Copenhagen,Denmark,Healthcare,DKK
+CARL-B.CO,CARL-B,Nasdaq Copenhagen,Denmark,Consumer Discretionary,DKK
+VESTAS.CO,VESTAS,Nasdaq Copenhagen,Denmark,Consumer Staples,DKK
+ORSTED.CO,ORSTED,Nasdaq Copenhagen,Denmark,Industrials,DKK
+RELIANCE.NS,Reliance Industries,NSE,India,Technology,INR
+TCS.NS,Tata Consultancy Services,NSE,India,Financials,INR
+HDFCBANK.NS,HDFC Bank,NSE,India,Healthcare,INR
+INFY.NS,Infosys,NSE,India,Consumer Discretionary,INR
+HINDUNILVR.NS,HINDUNILVR,NSE,India,Consumer Staples,INR
+ICICIBANK.NS,ICICIBANK,NSE,India,Industrials,INR
+SBIN.NS,SBIN,NSE,India,Energy,INR
+BHARTIARTL.NS,BHARTIARTL,NSE,India,Materials,INR
+ITC.NS,ITC,NSE,India,Utilities,INR
+KOTAKBANK.NS,KOTAKBANK,NSE,India,Communication Services,INR
+LT.NS,LT,NSE,India,Technology,INR
+AXISBANK.NS,AXISBANK,NSE,India,Financials,INR
+MARUTI.NS,MARUTI,NSE,India,Healthcare,INR
+SUNPHARMA.NS,SUNPHARMA,NSE,India,Consumer Discretionary,INR
+TITAN.NS,TITAN,NSE,India,Consumer Staples,INR
+ULTRACEMCO.NS,ULTRACEMCO,NSE,India,Industrials,INR
+BAJFINANCE.NS,BAJFINANCE,NSE,India,Energy,INR
+BAJAJFINSV.NS,BAJAJFINSV,NSE,India,Materials,INR
+HDFCLIFE.NS,HDFCLIFE,NSE,India,Utilities,INR
+SBILIFE.NS,SBILIFE,NSE,India,Communication Services,INR
+ASIANPAINT.NS,ASIANPAINT,NSE,India,Technology,INR
+NESTLEIND.NS,NESTLEIND,NSE,India,Financials,INR
+DMART.NS,DMART,NSE,India,Healthcare,INR
+ADANIENT.NS,ADANIENT,NSE,India,Consumer Discretionary,INR
+ADANIPORTS.NS,ADANIPORTS,NSE,India,Consumer Staples,INR
+TATASTEEL.NS,TATASTEEL,NSE,India,Industrials,INR
+TATAMOTORS.NS,TATAMOTORS,NSE,India,Energy,INR
+M&M.NS,M&M,NSE,India,Materials,INR
+BAJAJ-AUTO.NS,BAJAJ-AUTO,NSE,India,Utilities,INR
+HEROMOTOCO.NS,HEROMOTOCO,NSE,India,Communication Services,INR
+EICHERMOT.NS,EICHERMOT,NSE,India,Technology,INR
+TVSMOTOR.NS,TVSMOTOR,NSE,India,Financials,INR
+HINDALCO.NS,HINDALCO,NSE,India,Healthcare,INR
+JSWSTEEL.NS,JSWSTEEL,NSE,India,Consumer Discretionary,INR
+VEDL.NS,VEDL,NSE,India,Consumer Staples,INR
+COALINDIA.NS,COALINDIA,NSE,India,Industrials,INR
+ONGC.NS,ONGC,NSE,India,Energy,INR
+NTPC.NS,NTPC,NSE,India,Materials,INR
+POWERGRID.NS,POWERGRID,NSE,India,Utilities,INR
+BPCL.NS,BPCL,NSE,India,Communication Services,INR
+IOC.NS,IOC,NSE,India,Technology,INR
+GAIL.NS,GAIL,NSE,India,Financials,INR
+INDIGO.NS,INDIGO,NSE,India,Healthcare,INR
+IRCTC.NS,IRCTC,NSE,India,Consumer Discretionary,INR
+ZOMATO.NS,ZOMATO,NSE,India,Consumer Staples,INR
+PAYTM.NS,PAYTM,NSE,India,Industrials,INR
+NYKAA.NS,NYKAA,NSE,India,Energy,INR
+TATAPOWER.NS,TATAPOWER,NSE,India,Materials,INR
+ADANIGREEN.NS,ADANIGREEN,NSE,India,Utilities,INR
+ADANIPOWER.NS,ADANIPOWER,NSE,India,Communication Services,INR
+HAL.NS,HAL,NSE,India,Technology,INR
+BEL.NS,BEL,NSE,India,Financials,INR
+BDL.NS,BDL,NSE,India,Healthcare,INR
+DRREDDY.NS,DRREDDY,NSE,India,Consumer Discretionary,INR
+CIPLA.NS,CIPLA,NSE,India,Consumer Staples,INR
+LUPIN.NS,LUPIN,NSE,India,Industrials,INR
+AUROPHARMA.NS,AUROPHARMA,NSE,India,Energy,INR
+BIOCON.NS,BIOCON,NSE,India,Materials,INR
+DIVISLAB.NS,DIVISLAB,NSE,India,Utilities,INR
+HCLTECH.NS,HCLTECH,NSE,India,Communication Services,INR
+WIPRO.NS,WIPRO,NSE,India,Technology,INR
+TECHM.NS,TECHM,NSE,India,Financials,INR
+LTIM.NS,LTIM,NSE,India,Healthcare,INR
+PERSISTENT.NS,PERSISTENT,NSE,India,Consumer Discretionary,INR
+COFORGE.NS,COFORGE,NSE,India,Consumer Staples,INR
+MPHASIS.NS,MPHASIS,NSE,India,Industrials,INR
+DABUR.NS,DABUR,NSE,India,Energy,INR
+MARICO.NS,MARICO,NSE,India,Materials,INR
+COLPAL.NS,COLPAL,NSE,India,Utilities,INR
+GODREJCP.NS,GODREJCP,NSE,India,Communication Services,INR
+PIDILITIND.NS,PIDILITIND,NSE,India,Technology,INR
+BERGEPAINT.NS,BERGEPAINT,NSE,India,Financials,INR
+HAVELLS.NS,HAVELLS,NSE,India,Healthcare,INR
+VOLTAS.NS,VOLTAS,NSE,India,Consumer Discretionary,INR
+CROMPTON.NS,CROMPTON,NSE,India,Consumer Staples,INR
+SIEMENS.NS,SIEMENS,NSE,India,Industrials,INR
+ABB.NS,ABB,NSE,India,Energy,INR
+L&T.NS,L&T,NSE,India,Materials,INR
+DLF.NS,DLF,NSE,India,Utilities,INR
+GODREJPROP.NS,GODREJPROP,NSE,India,Communication Services,INR
+OBEROIRLTY.NS,OBEROIRLTY,NSE,India,Technology,INR
+PRESTIGE.NS,PRESTIGE,NSE,India,Financials,INR
+PHOENIXLTD.NS,PHOENIXLTD,NSE,India,Healthcare,INR
+TRENT.NS,TRENT,NSE,India,Consumer Discretionary,INR
+ABFRL.NS,ABFRL,NSE,India,Consumer Staples,INR
+JUBLFOOD.NS,JUBLFOOD,NSE,India,Industrials,INR
+WESTLIFE.NS,WESTLIFE,NSE,India,Energy,INR
+VBL.NS,VBL,NSE,India,Materials,INR
+TATACONSUM.NS,TATACONSUM,NSE,India,Utilities,INR
+BRITANNIA.NS,BRITANNIA,NSE,India,Communication Services,INR
+HINDZINC.NS,HINDZINC,NSE,India,Technology,INR
+NMDC.NS,NMDC,NSE,India,Financials,INR
+SAIL.NS,SAIL,NSE,India,Healthcare,INR
+JINDALSTEL.NS,JINDALSTEL,NSE,India,Consumer Discretionary,INR
+APLAPOLLO.NS,APLAPOLLO,NSE,India,Consumer Staples,INR
+ASTRAL.NS,ASTRAL,NSE,India,Industrials,INR
+POLYCAB.NS,POLYCAB,NSE,India,Energy,INR
+KEI.NS,KEI,NSE,India,Materials,INR
+CUMMINSIND.NS,CUMMINSIND,NSE,India,Utilities,INR
+BHEL.NS,BHEL,NSE,India,Communication Services,INR
+IRFC.NS,IRFC,NSE,India,Technology,INR
+RVNL.NS,RVNL,NSE,India,Financials,INR
+CONCOR.NS,CONCOR,NSE,India,Healthcare,INR
+GMRINFRA.NS,GMRINFRA,NSE,India,Consumer Discretionary,INR
+7203.T,Toyota Motor,TSE,Japan,Technology,JPY
+6758.T,Sony Group,TSE,Japan,Financials,JPY
+9984.T,SoftBank Group,TSE,Japan,Healthcare,JPY
+8306.T,Mitsubishi UFJ Financial,TSE,Japan,Consumer Discretionary,JPY
+6861.T,Keyence,TSE,Japan,Consumer Staples,JPY
+9432.T,NTT,TSE,Japan,Industrials,JPY
+6098.T,Recruit Holdings,TSE,Japan,Energy,JPY
+4502.T,Takeda Pharmaceutical,TSE,Japan,Materials,JPY
+4568.T,4568,TSE,Japan,Utilities,JPY
+6501.T,Hitachi,TSE,Japan,Communication Services,JPY
+6702.T,6702,TSE,Japan,Technology,JPY
+6902.T,6902,TSE,Japan,Financials,JPY
+6954.T,6954,TSE,Japan,Healthcare,JPY
+7267.T,Honda Motor,TSE,Japan,Consumer Discretionary,JPY
+7269.T,Suzuki Motor,TSE,Japan,Consumer Staples,JPY
+8001.T,Itochu,TSE,Japan,Industrials,JPY
+8002.T,8002,TSE,Japan,Energy,JPY
+8031.T,Mitsui & Co,TSE,Japan,Materials,JPY
+8058.T,Mitsubishi Corp,TSE,Japan,Utilities,JPY
+8316.T,Sumitomo Mitsui Financial,TSE,Japan,Communication Services,JPY
+8411.T,8411,TSE,Japan,Technology,JPY
+8766.T,8766,TSE,Japan,Financials,JPY
+8801.T,8801,TSE,Japan,Healthcare,JPY
+8802.T,8802,TSE,Japan,Consumer Discretionary,JPY
+9020.T,9020,TSE,Japan,Consumer Staples,JPY
+9022.T,9022,TSE,Japan,Industrials,JPY
+9201.T,9201,TSE,Japan,Energy,JPY
+9202.T,9202,TSE,Japan,Materials,JPY
+9433.T,9433,TSE,Japan,Utilities,JPY
+9501.T,9501,TSE,Japan,Communication Services,JPY
+9502.T,9502,TSE,Japan,Technology,JPY
+9503.T,9503,TSE,Japan,Financials,JPY
+9766.T,9766,TSE,Japan,Healthcare,JPY
+9983.T,9983,TSE,Japan,Consumer Discretionary,JPY
+3382.T,3382,TSE,Japan,Consumer Staples,JPY
+3401.T,3401,TSE,Japan,Industrials,JPY
+3402.T,3402,TSE,Japan,Energy,JPY
+3405.T,3405,TSE,Japan,Materials,JPY
+3407.T,3407,TSE,Japan,Utilities,JPY
+4004.T,4004,TSE,Japan,Communication Services,JPY
+4005.T,4005,TSE,Japan,Technology,JPY
+4063.T,4063,TSE,Japan,Financials,JPY
+4183.T,4183,TSE,Japan,Healthcare,JPY
+4188.T,4188,TSE,Japan,Consumer Discretionary,JPY
+4208.T,4208,TSE,Japan,Consumer Staples,JPY
+4452.T,4452,TSE,Japan,Industrials,JPY
+4503.T,4503,TSE,Japan,Energy,JPY
+4506.T,4506,TSE,Japan,Materials,JPY
+4507.T,4507,TSE,Japan,Utilities,JPY
+4519.T,4519,TSE,Japan,Communication Services,JPY
+4523.T,4523,TSE,Japan,Technology,JPY
+4578.T,4578,TSE,Japan,Financials,JPY
+4901.T,4901,TSE,Japan,Healthcare,JPY
+4902.T,4902,TSE,Japan,Consumer Discretionary,JPY
+5401.T,5401,TSE,Japan,Consumer Staples,JPY
+5406.T,5406,TSE,Japan,Industrials,JPY
+5411.T,5411,TSE,Japan,Energy,JPY
+5713.T,5713,TSE,Japan,Materials,JPY
+5714.T,5714,TSE,Japan,Utilities,JPY
+5801.T,5801,TSE,Japan,Communication Services,JPY
+5802.T,5802,TSE,Japan,Technology,JPY
+5803.T,5803,TSE,Japan,Financials,JPY
+6301.T,6301,TSE,Japan,Healthcare,JPY
+6302.T,6302,TSE,Japan,Consumer Discretionary,JPY
+6326.T,6326,TSE,Japan,Consumer Staples,JPY
+6367.T,6367,TSE,Japan,Industrials,JPY
+6383.T,6383,TSE,Japan,Energy,JPY
+6502.T,6502,TSE,Japan,Materials,JPY
+6503.T,6503,TSE,Japan,Utilities,JPY
+6504.T,6504,TSE,Japan,Communication Services,JPY
+6506.T,6506,TSE,Japan,Technology,JPY
+6508.T,6508,TSE,Japan,Financials,JPY
+6594.T,6594,TSE,Japan,Healthcare,JPY
+6645.T,6645,TSE,Japan,Consumer Discretionary,JPY
+6701.T,6701,TSE,Japan,Consumer Staples,JPY
+6703.T,6703,TSE,Japan,Industrials,JPY
+6723.T,6723,TSE,Japan,Energy,JPY
+6724.T,6724,TSE,Japan,Materials,JPY
+6752.T,6752,TSE,Japan,Utilities,JPY
+6753.T,6753,TSE,Japan,Communication Services,JPY
+6762.T,6762,TSE,Japan,Technology,JPY
+6770.T,6770,TSE,Japan,Financials,JPY
+6806.T,6806,TSE,Japan,Healthcare,JPY
+6841.T,6841,TSE,Japan,Consumer Discretionary,JPY
+6857.T,6857,TSE,Japan,Consumer Staples,JPY
+6869.T,6869,TSE,Japan,Industrials,JPY
+6920.T,6920,TSE,Japan,Energy,JPY
+6952.T,6952,TSE,Japan,Materials,JPY
+6971.T,6971,TSE,Japan,Utilities,JPY
+6976.T,6976,TSE,Japan,Communication Services,JPY
+6981.T,6981,TSE,Japan,Technology,JPY
+6988.T,6988,TSE,Japan,Financials,JPY
+7011.T,7011,TSE,Japan,Healthcare,JPY
+7012.T,7012,TSE,Japan,Consumer Discretionary,JPY
+7013.T,7013,TSE,Japan,Consumer Staples,JPY
+7201.T,7201,TSE,Japan,Industrials,JPY
+7202.T,7202,TSE,Japan,Energy,JPY
+7205.T,7205,TSE,Japan,Materials,JPY
+7211.T,7211,TSE,Japan,Utilities,JPY
+7261.T,7261,TSE,Japan,Communication Services,JPY
+7270.T,7270,TSE,Japan,Technology,JPY
+7272.T,7272,TSE,Japan,Financials,JPY
+7309.T,7309,TSE,Japan,Healthcare,JPY
+7731.T,7731,TSE,Japan,Consumer Discretionary,JPY
+7733.T,7733,TSE,Japan,Consumer Staples,JPY
+7735.T,7735,TSE,Japan,Industrials,JPY
+7741.T,7741,TSE,Japan,Energy,JPY
+7751.T,7751,TSE,Japan,Materials,JPY
+7752.T,7752,TSE,Japan,Utilities,JPY
+7762.T,7762,TSE,Japan,Communication Services,JPY
+STMPA.PA,STMicroelectronics,Euronext Paris,France,Technology,EUR
+KER.PA,Kering,Euronext Paris,France,Consumer Discretionary,EUR
+DSY.PA,Dassault Systemes,Euronext Paris,France,Technology,EUR
+ORA.PA,Orange,Euronext Paris,France,Communication Services,EUR
+GLE.PA,Societe Generale,Euronext Paris,France,Financials,EUR
+EL.PA,EssilorLuxottica,Euronext Paris,France,Healthcare,EUR
+HO.PA,Thales,Euronext Paris,France,Industrials,EUR
+LR.PA,Legrand,Euronext Paris,France,Industrials,EUR
+SREN.SW,Swiss Re,SIX,Switzerland,Financials,CHF
+ANTO.L,Antofagasta,LSE,United Kingdom,Materials,GBP
+FRES.L,Fresnillo,LSE,United Kingdom,Materials,GBP
+OCDO.L,Ocado Group,LSE,United Kingdom,Consumer Staples,GBP
+JD.L,JD Sports,LSE,United Kingdom,Consumer Discretionary,GBP
+MOTHERSON.NS,Samvardhana Motherson,NSE,India,Consumer Discretionary,INR
+BOSCHLTD.NS,Bosch,NSE,India,Industrials,INR
+ASHOKLEY.NS,Ashok Leyland,NSE,India,Industrials,INR
+EXIDEIND.NS,Exide Industries,NSE,India,Consumer Discretionary,INR
+JKCEMENT.NS,JK Cement,NSE,India,Materials,INR
+RAMCOCEM.NS,Ramco Cements,NSE,India,Materials,INR
+VIV.PA,Vivendi,Euronext Paris,France,Communication Services,EUR

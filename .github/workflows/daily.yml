@@ -1,0 +1,29 @@
+name: Daily data quality run
+
+on:
+  schedule:
+    - cron: "0 6 * * *"  # 06:00 UTC every day
+  workflow_dispatch:
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Run daily pipeline (full)
+        run: python run_daily.py --full
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: dq-results
+          path: |
+            data/processed/profile_summary.csv
+            data/processed/recon_summary.csv
+            data/processed/ingest_log.csv

@@ -1,0 +1,10 @@
+venv/
+.venv/
+data/raw/
+data/processed/*.duckdb
+data/processed/*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.streamlit/

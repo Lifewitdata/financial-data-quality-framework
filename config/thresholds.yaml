@@ -1,0 +1,52 @@
+# All thresholds live here. No threshold number should be hard-coded in code.
+# Change a number here, re-run the pipeline, and the checks use the new value.
+return_zscore: 3.0
+rolling_window: 60
+volume_iqr_multiplier: 1.5
+recon_tolerance_pct: 0.5
+stale_days: 3
+split_drops_pct: [50, 66, 75]
+split_tolerance_pct: 5.0
+split_adj_max_pct: 10.0
+market_wide_return_pct: 2.0
+market_wide_share_pct: 50.0
+mad_multiplier: 5.0
+spike_return_pct: 20.0
+# Quality score: score = 100 - (high_weight * high + medium_weight * medium + low_weight * low), floored at 0.
+scoring_weights:
+  high: 10
+  medium: 5
+  low: 2
+# Repeat rule: this many issues of the same check for the same ticker escalates it.
+repeat_escalate_count: 3
+# Triage: which check goes where. L1 = safe to auto-fix (logged), L2 = human looks at it,
+# Escalate = hand to Data Science.
+triage:
+  L1:
+    - missing_trading_days
+    - stale_data
+    - currency_exchange_mismatch
+  L2:
+    - recon_price_diff
+    - volume_spike_iqr
+    - daily_return_spike
+    - return_spike_mad
+    - null_values
+    - duplicate_ticker_date
+  Escalate:
+    - suspected_unadjusted_split
+    - negative_price
+    - high_lt_low
+    - close_outside_high_low
+# Expected currency per exchange, used by the currency check.
+expected_currency:
+  NYSE: USD
+  NASDAQ: USD
+  LSE: GBP
+  NSE: INR
+  TSE: JPY
+  Xetra: EUR
+  Euronext Paris: EUR
+  Euronext Amsterdam: EUR
+  Borsa Italiana: EUR
+  SIX: CHF

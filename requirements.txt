@@ -1,0 +1,14 @@
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+duckdb>=0.10
+pyarrow>=14.0
+pandas_market_calendars>=4.3
+pyyaml>=6.0
+plotly>=5.18
+streamlit>=1.32
+pytest>=8.0
+requests>=2.31
+pandas_datareader>=0.10
+jupyter>=1.0
